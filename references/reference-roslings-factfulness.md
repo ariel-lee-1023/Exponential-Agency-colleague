@@ -4,12 +4,12 @@
 *Interpretive status: named frameworks and examples are attributed to this book; operational checks and critical limits are editorial synthesis, not quotations.*
 
 ## Mental Model (read first)
-Replace dramatic impressions with a proportional, updatable picture of how people actually live. The authors identify ten instincts that distort judgment, pairing each with a corrective habit. Their central discipline is to hold level and direction together: a situation can be bad and improving. Factfulness is neither compulsory optimism nor a claim that an average improvement settles every local decision.
+Replace dramatic impressions with a proportional, updatable picture of how people actually live. Ten instincts can distort judgment; each is paired with a corrective habit. The central discipline is to hold level and direction together: a situation can be bad and improving. Factfulness is neither compulsory optimism nor a claim that an average improvement settles every local decision.
 
 ## Frameworks & Structure
 ### 1. The Gap Instinct
 - **Look for the majority** — A story dividing the world into two opposed groups can erase the large population between them. Inspect the distribution and overlap before accepting a binary. Contrasting extremes or averages can describe a real difference while still misrepresenting most people.
-- **Four income levels** — The book uses roughly $2, $8, and $32 per person per day as boundaries, expressed in its purchasing-power framework. These levels make material conditions more visible than “developed/developing.” They are publication-era analytical categories, not current official poverty lines or immutable identities.
+- **Four income levels** — The boundaries are roughly $2, $8, and $32 per person per day, expressed in the source’s purchasing-power framework. These levels make material conditions more visible than “developed/developing.” They are publication-era analytical categories, not current official poverty lines or immutable identities.
 - **The view from up here** — A wealthy observer can see all lower incomes as equally poor. Translate a change into everyday capabilities: water, transport, lighting, food storage, education, or protection against shocks. A small absolute income increase may transform life when the baseline is low.
 
 ### 2. The Negativity Instinct
@@ -49,7 +49,7 @@ Replace dramatic impressions with a proportional, updatable picture of how peopl
 ### 10. The Urgency Instinct
 - **Take a breath** — A demand for immediate decisive action can suppress attention to uncertainty and side effects. Seek the minimum reliable data and a proportionate next step. This is a safeguard against panic, not a general instruction to delay when delay itself has an established cost.
 - **Step-by-step action** — State uncertainty, consider scenarios, and monitor the result of an intervention. Predictions are not certainties. Avoid both reckless action and fatalistic paralysis, and prefer decisions whose effects can be observed and corrected where that is feasible.
-- **Five global risks** — The authors emphasize global pandemic, financial collapse, world war, climate change, and extreme poverty, while acknowledging unknown risks. Their selection reflects scale and evidence, not a claim of completeness. The list demonstrates that fact-based progress awareness can coexist with serious risk preparation.
+- **Five global risks** — The selected risks are global pandemic, financial collapse, world war, climate change, and extreme poverty, alongside acknowledged unknown risks. The selection reflects scale and evidence, not a claim of completeness. The list demonstrates that fact-based progress awareness can coexist with serious risk preparation.
 
 ### 11. Factfulness in Practice
 - **Teach and institutionalize correction** — Build habits of humility, curiosity, comparison, and updating into education, organizations, journalism, and everyday life. The practical result should be a corrected judgment or decision. Memorizing the names of the instincts without testing one's own favorite narrative misses the method.

@@ -11,7 +11,7 @@ Useful originality starts by making room to notice, then collecting insight, sel
 ### Part I — Create Space (chapters 1–6)
 Source: lines 197–495. These practices vary inputs and loosen habitual judgment before selecting an answer.
 
-- **Start With Breathing:** bring deliberate attention to an automatic activity. The book uses breathing as an entry to mental space; do not turn its physiological stories into a prescribed breathing regimen or a guaranteed creativity effect.
+- **Start With Breathing:** bring deliberate attention to an automatic activity. Breathing is the proposed entry to mental space; do not turn its physiological stories into a prescribed breathing regimen or a guaranteed creativity effect.
 - **Ditch Your Prebuttals:** postpone a counterargument formed before hearing the actual claim. Ask whether an old impression is doing the work of present evidence. Delayed judgment leaves room to understand; it does not require accepting the eventual claim.
 - **Make Oasis Moments:** arrange a brief interruption of overload, either by stepping aside or attending to one detail amid activity. The function is enough space to notice and connect, not a universal retreat or silence requirement.
 - **Embrace Danger:** encounter unfamiliar tasks and reduce unnecessary reliance on guides. For this library, apply as a bounded departure from routine where error is tolerable; a playground anecdote does not justify withdrawing safeguards from consequential work.
@@ -36,7 +36,7 @@ Source: lines 781–1071. Curating means deciding what deserves attention and wh
 - **Be a Satisficer:** set a sufficient standard and commit once it is met instead of continuing an unbounded search for the best option. Keep the standard tied to the task. This is useful for choosing an investigable idea; it does not make an inadequately safe design acceptable.
 - **See the Other Side:** describe another plausible perspective on the same situation. **Embrace Dual Truths** and **Tell Situational Backstories** support this move. The duck–rabbit image illustrates alternate construals, not equal truth of all incompatible empirical claims. The source's platypus-as-mammal-and-reptile illustration is erroneous and is excluded.
 - **Add Constraints:** restrict scope, time, resources, or form to make selection productive. **Practice the Art of Subtraction** and **Invite Brevity** operationalize the method. A useful constraint sharpens the problem; one that removes an essential beneficiary need should be revised.
-- **Use Augmented Creativity:** use a human or technical collaborator to enhance and criticize the idea. The authors describe asking generative AI for hostile reviews and reactions from several audience perspectives. Such simulation is a way to generate objections, not evidence that real audiences hold them or that the system has checked factual accuracy.
+- **Use Augmented Creativity:** use a human or technical collaborator to enhance and criticize the idea. Asking generative AI for hostile reviews and reactions from several audience perspectives is one proposed practice. Such simulation is a way to generate objections, not evidence that real audiences hold them or that the system has checked factual accuracy.
 
 ### Part IV — Define the Twist (chapters 19–24)
 Source: lines 1073–1375. Keep the distinctions among the six moves; they produce different alternatives.

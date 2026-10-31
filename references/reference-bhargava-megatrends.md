@@ -4,7 +4,7 @@
 **Publication context:** 2020, Ideapress; supplied front matter lists hardcover ISBN 978-1-94085-896-8 and paperback ISBN 978-1-64487-002-8. Part I presents mindsets and curation/application methods, Part II ten megatrends, and Part III retrospective 2011–2019 reports. Dates describe the source, not present adoption. Locators below use source-local Markdown lines; some headings and retrospective grades are damaged in conversion.
 
 ## Mental Model (read first)
-A non-obvious trend is a constructed interpretation of changing behavior, assembled from observations across contexts. The unusual story is an ingredient; the trend is the explanation connecting ingredients. Bhargava separates collecting, interpreting, communicating, and validating so that an attractive label does not substitute for the underlying shift. The library adds explicit rival explanations and discriminating tests; these are an editorial extension, not extra steps claimed for his method.
+A non-obvious trend is a constructed interpretation of changing behavior, assembled from observations across contexts. The unusual story is an ingredient; the trend is the explanation connecting ingredients. Collecting, interpreting, communicating, and validating are distinct activities; an attractive label cannot substitute for the underlying shift. The library adds explicit rival explanations and discriminating tests; these are an editorial extension, not extra steps claimed for his method.
 
 ## Frameworks & Structure
 
@@ -59,7 +59,7 @@ The Human Mode material connects service empathy, inclusion, and human advice; t
 ### Part III — Retrospective reports and the limits of self-assessment
 Source: “How to Read These Past Trend Reports,” lines 2685–2721; “B2Beyond Marketing,” 4669–4675.
 
-The retrospective uses A–D longevity grades with participant/reader feedback and continued collection of examples. The author reserves F for an idea never accurate and gives D to ideas that did not persist beyond their original year. He also reports editing past wording for clarity while intending to preserve meaning. This is a record of evolving interpretation, not a preregistered forecast contest or independent accuracy estimate; the converted text does not reliably retain individual graphic grades.
+The retrospective uses A–D longevity grades with participant/reader feedback and continued collection of examples. F denotes an idea never accurate; D denotes ideas that did not persist beyond their original year. Past wording was edited for clarity with the stated intention of preserving meaning. This is a record of evolving interpretation, not a preregistered forecast contest or independent accuracy estimate; the converted text does not reliably retain individual graphic grades.
 
 **B2Beyond Marketing** is an instructive qualification: the retrospective says the pattern struggled to accelerate because organizations resisted different thinking. An appealing pattern and an institutional ability to act on it are separate claims. Do not invent the missing grade or equate resistance with lack of imagination alone.
 

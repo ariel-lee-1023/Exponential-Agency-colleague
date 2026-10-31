@@ -4,7 +4,7 @@
 *Interpretive status: named frameworks and examples are attributed to this book; operational checks and critical limits are editorial synthesis, not quotations.*
 
 ## Mental Model (read first)
-Kelly treats technological change as a set of overlapping processes rather than a sequence of products. His twelve verbs describe broad tendencies whose particular expressions remain open to design and social choice. Use the tendencies to search for changing activities and sources of value; they are not forecasts of winning companies or guarantees about outcomes.
+Technological change consists of overlapping processes rather than a sequence of products. The twelve verbs describe broad tendencies whose particular expressions remain open to design and social choice. Use the tendencies to search for changing activities and sources of value; they are not forecasts of winning companies or guarantees about outcomes.
 
 ## Frameworks & Structure
 ### 1. Becoming
@@ -14,7 +14,7 @@ Kelly treats technological change as a set of overlapping processes rather than 
 
 ### 2. Cognifying
 - **Cognifying** — Add useful intelligence to activities and objects. The valuable question is what cognitive work a task requires, not whether the system resembles a human personality. Specialized intelligence can change a workflow without general intelligence, and different tasks can benefit from different kinds of cognition.
-- **Cheap parallel computation, big data, better algorithms** — Kelly identifies these as complementary contributors to AI progress. Diagnose the limiting ingredient in a concrete system. More compute cannot automatically repair unsuitable data, missing feedback, unclear objectives, or a badly specified task.
+- **Cheap parallel computation, big data, better algorithms** — These are complementary contributors to AI progress. Diagnose the limiting ingredient in a concrete system. More compute cannot automatically repair unsuitable data, missing feedback, unclear objectives, or a badly specified task.
 - **Human–machine complementarity** — The centaur idea combines human and machine capabilities in a process that uses each where it helps. Evaluate the team arrangement against relevant alternatives. The book's historical chess examples do not prove that a human-in-the-loop system will outperform autonomous systems in every later domain.
 - **Changing work** — The four categories include work machines can do better, work humans could not do, work people had not yet imagined, and work humans initially do. These distinguish substitution from creation of new activities. They do not establish that every displaced worker can easily reach the new opportunities.
 
@@ -28,11 +28,11 @@ Kelly treats technological change as a set of overlapping processes rather than 
 - **Screening** — Information becomes dynamic, connected, annotated, and increasingly encountered through screens. Reading moves among text, images, links, and interaction. The design question is which form helps the activity, including when persistent linear reading is useful; a screen does not make fragmented attention desirable.
 
 ### 5. Accessing
-- **Access over ownership** — People can obtain a service when needed without owning its full means of production. Kelly links this with dematerialization, real-time on-demand service, decentralization, platform synergy, and clouds. Evaluate availability and dependence along with convenience: access can be revoked or changed by its provider.
+- **Access over ownership** — People can obtain a service when needed without owning its full means of production. This connects with dematerialization, real-time on-demand service, decentralization, platform synergy, and clouds. Evaluate availability and dependence along with convenience: access can be revoked or changed by its provider.
 - **Platform synergy and clouds** — Shared infrastructure lets multiple participants combine capabilities and scale services. The benefit depends on functioning interfaces and reliable coordination. A platform is not just a collection of users; it needs an exchange that participants value and rules that keep it workable.
 
 ### 6. Sharing
-- **Sharing, cooperation, collaboration, collectivism** — Kelly distinguishes increasingly coordinated forms of collective activity. Moving from contribution to a coherent shared result requires additional organization. Choose the appropriate coordination level rather than assuming that open contributions spontaneously become a maintained product or community.
+- **Sharing, cooperation, collaboration, collectivism** — These are increasingly coordinated forms of collective activity. Moving from contribution to a coherent shared result requires additional organization. Choose the appropriate coordination level rather than assuming that open contributions spontaneously become a maintained product or community.
 - **Hybrid organization** — Productive systems can mix broad participation with structured responsibility. A simple choice between total central control and complete decentralization misses this design space. Ask who contributes, who integrates, who resolves disagreements, and who carries continuing maintenance.
 
 ### 7. Filtering
@@ -47,14 +47,14 @@ Kelly treats technological change as a set of overlapping processes rather than 
 
 ### 10. Tracking
 - **Quantified self** — Cheap sensors make observation of personal patterns easier. A measurement becomes useful when it informs a question and a decision. Distinguish observation from causal evidence, particularly in health; self-tracking does not by itself validate a treatment or explain a mechanism.
-- **Reciprocal transparency** — Kelly considers extensive tracking alongside the prospect of visibility into those who track. That is a normative proposal with demanding power assumptions. Data collection is not automatically reciprocal, and more information does not itself establish consent, accountability, or a right to exit.
+- **Reciprocal transparency** — Extensive tracking could be accompanied by visibility into those who track. That is a normative proposal with demanding power assumptions. Data collection is not automatically reciprocal, and more information does not itself establish consent, accountability, or a right to exit.
 
 ### 11. Questioning
 - **Abundant answers, valuable questions** — As answers become easier to obtain, framing consequential new questions gains importance. A productive question exposes an assumption or opens a line of inquiry. This is a search heuristic, not evidence that machines can never generate questions or that correct answers cease to matter.
 - **Wikipedia and collective knowledge** — Kelly's initial doubts about open editing illustrate the need to revise beliefs when a new arrangement works. The mechanism involves continuing correction and organization, not pure unfiltered aggregation. Study how contributors and governance produce the result before copying only the open door.
 
 ### 12. Beginning
-- **Beginning** — The current networked system remains early and open to invention. Kelly's perspective encourages participation in shaping forms rather than waiting for a settled future. The opportunity is to make a useful contribution to a specific process, not to assume that any new product will succeed.
+- **Beginning** — The current networked system remains early and open to invention. Participation can shape forms while the future remains unsettled. The opportunity is to make a useful contribution to a specific process, not to assume that any new product will succeed.
 
 ## Worked Example
 Kelly's freestyle chess discussion describes a centaur arrangement in which people work with chess programs and decide how to use or override their suggestions. The case shifts the unit of comparison from a person versus a machine to a combined process. Its transferable question is how search, evaluation, error correction, and final choice are allocated. A new application would compare that arrangement with human-only and machine-only alternatives on the same task and quality criterion. The book's reported tournament results are historical examples; they are not current chess rankings or a general law that human participation always adds value.

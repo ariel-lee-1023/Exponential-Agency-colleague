@@ -23,14 +23,14 @@ The book pairs five advantages with five disadvantages:
 | **Boundless** | Reinforcing interactions can create further structure and possibilities. | **Nonunderstandable:** causal attribution becomes difficult in recursive networks. |
 | **Novelty** | Variation and recombination can discover forms a designer did not specify. | **Nonimmediate:** layers and relationships take time to settle and develop. |
 
-The pairings organize the tradeoffs for this reference; they are not five one-to-one correspondences proposed by Kelly. His strong labels are design claims, not guarantees or literal absence of all limits. The source itself contrasts entertaining emergence in a game with dangerous surprises in air-traffic control, and explicitly retains responsibility despite incomplete understanding.
+These are separate lists, not one-to-one pairings. The strong labels are design claims, not guarantees or literal absence of all limits. The source itself contrasts entertaining emergence in a game with dangerous surprises in air-traffic control, and explicitly retains responsibility despite incomplete understanding.
 
 ### Chapters 3–4 — Machines with an Attitude; Assembling Complexity
 Source: chapters begin at lines 273 and 459; subsumption passage 335–363; prairie discussion 459–479.
 
 **Subsumption architecture**, attributed to Rodney Brooks: working local behaviors can operate on their own while later layers suppress or subsume them when needed. In the account, a higher behavior is added without continually rewriting the tested base. This offers a concrete alternative to specifying a complete global representation before any useful behavior works.
 
-**Grow by chunking:** develop a simple functioning unit, test its interactions, and build complexity incrementally. The prairie-restoration example shows why assembling the apparent list of ingredients is insufficient: processes, history, and time matter. Kelly uses the reintroduction of fire as a missing ecological relationship; it is not a site-independent land-management recommendation.
+**Grow by chunking:** develop a simple functioning unit, test its interactions, and build complexity incrementally. The prairie-restoration example shows why assembling the apparent list of ingredients is insufficient: processes, history, and time matter. Reintroduction of fire restores a missing ecological relationship in this case; it is not a site-independent land-management recommendation.
 
 **Applicability:** local units need meaningful feedback and enough autonomy to respond; interfaces and conflicts still require design. Merely dividing a centralized process into smaller boxes does not create adaptation. Likewise, protecting a working base cannot mean preserving a rule whose effects have become harmful.
 
@@ -50,7 +50,7 @@ Source: lines 777–871, especially 801–809, 827–847.
 
 **Feedback:** an action's effects return as information influencing subsequent action. **Negative feedback** counters a deviation from a target; **positive feedback** amplifies a change. These signs describe the loop's direction, not whether the outcome is morally good or bad. A growing trust loop and a runaway error loop can both reinforce themselves.
 
-**Self-regulation and metacontrol:** Kelly moves from a regulator maintaining a setpoint to a further loop changing that setpoint. A system can adapt its activity while retaining a fixed goal, or adapt the rule governing its goal. These require different authority and review.
+**Self-regulation and metacontrol:** A further loop can change the setpoint that a regulator maintains. A system can adapt its activity while retaining a fixed goal, or adapt the rule governing its goal. These require different authority and review.
 
 The steel-rolling case illustrates output-based regulation: a measurable thickness deviation can be corrected by adjusting a coupled variable when sufficient controllable range exists. That qualification is essential. Measuring one proxy is not enough if the target outcome is missing, the linkage changes, or the available action cannot compensate.
 

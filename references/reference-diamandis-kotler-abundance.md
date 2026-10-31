@@ -4,7 +4,7 @@
 *Interpretive status: named frameworks and examples are attributed to this book; operational checks and critical limits are editorial synthesis, not quotations.*
 
 ## Mental Model (read first)
-Scarcity can describe a failure of access rather than an absolute absence of resources. Diamandis and Kotler look for tools that change the cost of making a resource usable, then combine those tools with entrepreneurial coordination, capital, and new participants. Their abundance target is a life of possibility with basic needs met, not unlimited luxury. This is a program of intervention supported by historical examples, not proof that distribution will take care of itself.
+Scarcity can describe a failure of access rather than an absolute absence of resources. Tools that change the cost of making a resource usable can combine with entrepreneurial coordination, capital, and new participants. The abundance target is a life of possibility with basic needs met, not unlimited luxury. This is a program of intervention supported by historical examples, not proof that distribution will take care of itself.
 
 ## Frameworks & Structure
 ### Perspective: chapters 1–4

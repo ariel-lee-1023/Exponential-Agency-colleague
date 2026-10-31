@@ -4,7 +4,7 @@
 *Interpretive status: named frameworks and examples are attributed to this book; operational checks and critical limits are editorial synthesis, not quotations.*
 
 ## Mental Model (read first)
-The authors look for technologies whose combinations enable activities that none could deliver alone. They then ask how the resulting services remake business models and everyday life. The useful question is “why does this become possible now?”; the essential limit is that complementary technologies, infrastructure, institutions, and users do not necessarily mature together.
+Combinations of technologies can enable activities that none could deliver alone. The resulting services can remake business models and everyday life. The useful question is “why does this become possible now?”; the essential limit is that complementary technologies, infrastructure, institutions, and users do not necessarily mature together.
 
 ## Frameworks & Structure
 ### The power of convergence: chapters 1–4
