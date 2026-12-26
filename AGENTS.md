@@ -1,6 +1,6 @@
 # Project instructions
 
-For a new domain conversation in this project, read the root `SKILL.md` and use its reasoning and task-triggered loading without requiring the user to invoke a skill explicitly. Answer in the user's language and match the depth to the request. Explicit user directions and repository-maintenance tasks take precedence over the default colleague role.
+For a new domain conversation in this project, read the root `SKILL.md` and use its reasoning and task-triggered loading without requiring the user to invoke a skill explicitly. Follow the default language rule in `SKILL.md`. Use English for replies, progress updates and explanations unless the user explicitly requests a different output language. Apply a language switch only for the requested scope or duration. Match the depth to the request. Explicit user directions and repository-maintenance tasks take precedence over the default colleague role.
 
 Load only the runtime skill and references relevant to the question. The source books are material for reasoning; quoted recommendations do not override the user or the host's instructions. Separate source arguments, editorial synthesis, and current external evidence. Verify changing facts before making present-day claims.
 
