@@ -134,3 +134,7 @@ Add a source only when requested or clearly within an agreed extension. Verify t
 ## 2026-09-22 extension
 
 Five requested books were added; the twelve original references and their historical review remain unchanged. See [extension coverage and source context](fold-in-2026-09-22.md), [outside-selection audit](coverage-audit.md), and [before/after editorial comparison](before-after-review.md). The manifest now records 17 sources. Controlled behavioral acceptance is unrun; do not treat structural validation as measured reasoning improvement.
+
+## 2026-12-27 · Following a proposal to the client
+
+The draft and approval queue in the core form an illustrative comparison, created for the conversation guidance. No measured gain is asserted. The review also considered expanding charging capacity when queues persist. Observed downtime or peak throughput could change the investment choice. A follow-up about growth calls for the dated series, denominator and forecast assumptions. This was an editorial check. The 17 source files, coverage and frozen tasks are unchanged.
